@@ -8,7 +8,7 @@
 
 <p align="center">
   <strong>Information Systems Student at UPN "Veteran" Jakarta</strong><br/>
-  Software, mobile, Cloud, data &amp; CyberSecurity
+  Software, Mobile, Cloud, Data &amp; CyberSecurity
 </p>
 
 <p align="center">
